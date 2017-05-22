@@ -1,7 +1,0 @@
-
-# BÁO CÁO PHÂN QUYỀN CƠ SỞ DỮ LIỆU NHÓM 1412439-1412529-1412270
- 
-## Policy_01_DAC
-
-
-
